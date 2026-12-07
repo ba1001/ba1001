@@ -75,6 +75,6 @@ Sistema empresarial para pymes de Costa Rica: **facturación electrónica con Ha
 
 <div align="center">
 
-📫 **Contacto:** *(agrega aquí tu correo o LinkedIn)*
+📫 **Contacto:** *solylunaaff@gmail.com*
 
 </div>
