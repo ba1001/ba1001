@@ -86,6 +86,6 @@ Proyectos reales hechos para empresas. Por confidencialidad no se muestra el có
 
 <div align="center">
 
-📫 **Contacto:** *(agrega aquí tu correo o LinkedIn)*
+📫 **Contacto:** *solylunaaff@gmail.com*
 
 </div>
