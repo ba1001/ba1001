@@ -67,6 +67,17 @@ Sistema empresarial para pymes de Costa Rica: **facturación electrónica con Ha
 
 ---
 
+## 💼 Casos de estudio (proyectos privados para clientes)
+
+Proyectos reales hechos para empresas. Por confidencialidad no se muestra el código ni el nombre del cliente; las imágenes son ilustrativas con datos ficticios.
+
+| Proyecto | Qué resuelve |
+|---|---|
+| 🎓 [**Plataforma de entrenamiento para equipos de operaciones**](https://github.com/ba1001/caso-plataforma-entrenamiento) | Rutas de aprendizaje, evaluaciones con insignias y un entrenador con IA que responde citando el material oficial |
+| 🛒 [**Catálogo en línea con solicitud de cotización**](https://github.com/ba1001/caso-catalogo-cotizaciones) | Catálogo público, importación desde Excel, métricas de búsquedas e ingreso seguro en dos pasos |
+
+---
+
 ## 🧰 Herramientas que uso
 
 `Python` · `PyCharm` · `Flask` · `FastAPI` · `Flet` · `PyTorch` · `SQLite / PostgreSQL` · `PyInstaller` · `Inno Setup` · `Git`
